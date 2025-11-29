@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    
+    <title>Registration Page</title>
+    <style>
+        header{
+            width: 100%;
+            margin: 0%;
+        }
+        header>div{
+            padding: 40px;
+            font-size: 35px;
+            background-color: rgb(37, 196, 37);
+            color: white;
+            text-align: center;
+            font-weight:bold;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-style: italic;
+            text-shadow: 2px 2px 5px red;
+        }
+        section>div{
+            border: 2px solid rgb(37, 196, 37);
+            border-radius: 7px;
+            margin-left: 30%;
+            margin-top: 5%;
+            margin-bottom: 50px;
+            height: 450px;
+            width: 600px;
+        }
+        #div1{
+            padding: 10px;
+            margin: 50px 100px 50px 100px;
+            text-align: center;
+            background-color: rgb(37, 196, 37);
+            color: white;
+        }
+        form{
+            margin-left: 30px;
+
+        }
+      
+        #s{
+            margin-left: 130px;
+            background-color:  rgb(37, 196, 37);
+            border-radius: 7px;
+            color: white;
+            padding: 5px 50px;
+        }
+       #cen1{
+        margin-left: 90px;
+       }
+        #FirstName{
+        margin-left: 65px;
+       }
+       #Dep{
+        margin-left: 80px;
+       }
+       #MobNo{
+        margin-left: 80px;
+       }
+      center>#s1{
+        background-color:  rgb(37, 196, 37);
+        color: white;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 50px;
+        padding-right: 50px;
+        border-radius: 3px;
+        margin-top: 10px;
+      }
+      center>a>#b1{
+        background-color:  rgb(82, 162, 220);
+        color: white;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-radius: 3px;
+        margin-top: 10px;
+      }
+      footer{
+        width: 100%;
+        height: 90px;
+        margin-top: 50px;
+        margin: 0%;
+        background-color:  rgb(37, 196, 37);
+      }
+    </style>
+</head>
+<body>
+    <header>
+        <div><MArquee>STUDENT ATTENDANCE MANAGEMENT</MArquee></div>
+    </header>
+    <section>
+        <div>
+            <div id="div1">Attendance Form</div>
+        <form action="TakeAttendance.php" method="POST">
+            <div id="cen1">
+            <label for="FirstName" class="c1">Select Date : </label>
+            <input type='date' name='date'><br><br>
+
+            <label for="Dep" class="c1"> Enter Roll Number : </label>
+            <input type='text' name='roll' placeholder="Roll Numbert"><br><br>
+            
+            <input type='submit'id="s" name='submit' value='save'><br><br>
+
+            
+        </div>
+            <!-- <label for="date" class="c1">Date</label>
+            <input type="date" name="Date" value="Date" id="date"><br><br>
+    
+     -->    <!-- <label for="address" class="c1">Address : </label><br>
+            <textarea name="Address" id="address" placeholder="Address" cols="30" rows="5"></textarea><br><br> -->
+        
+        </form>
+        </div>
+    </section>
+    
+    <!--Footer Start-->
+    <footer>
+        <div></div>
+    </footer>
+    <!--Footer Start-->
+</body>
+</html>

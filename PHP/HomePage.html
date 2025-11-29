@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    
+    <title>Home Page</title>
+    <style>
+        header{
+            width: 100%;
+            margin: 0%;
+        }
+        header>div{
+            padding: 40px;
+            font-size: 35px;
+            background-color: rgb(37, 196, 37);
+            color: white;
+            text-align: center;
+            font-weight:bold;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-style: italic;
+            text-shadow: 2px 2px 5px red;
+        }
+        #main{
+            display: flex;
+            flex-grow: 1;
+        }
+        #section{
+            display: flex;
+            padding: 20px;
+
+        }
+        #s1{
+            height: 100px;
+            width: 100px;
+            border-radius: 50px;
+            margin-left: 200px;
+        }
+        #s2{
+            font-weight:bold;
+            font-size: 35px;
+            margin-left: 40px;
+            padding: 20px;
+        }
+        #s1>img{
+            border-radius: 50px;
+        }
+        #main>#div1{
+            border: 1px solid;
+            height: 500px;
+            width: 750px;
+            margin: 70px;
+            margin-top: 40px;
+            margin-left: 150px;
+        }
+
+        #div2{
+        border:2px solid rgb(37, 196, 37);
+        height: 500px;
+        padding: 40px; 
+        margin-top: 40px;
+        border-radius: 10px;
+        }
+        #div2>form{
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+
+        #login>button{
+        border:1px solid blue;
+        border-radius: 3px;
+        background-color: blue;
+        margin-right: 10px;
+        }
+        #login>button>a{
+            color: white;
+            text-decoration: none;
+        }
+        #login1{
+            text-align: center;
+            padding: 10px;
+            background-color: rgb(37, 196, 37);
+            color: white;
+            border-radius: 3px;
+        }
+        .submit{
+            background-color: rgb(37, 196, 37);
+            color: white;
+            padding:5px 80px ;
+        }
+        .submit1{
+            background-color: rgb(37, 196, 37);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        #span2{
+            font-weight: bold;
+            font-size: 20px;
+        }
+        footer{
+        width: 100%;
+        height: 90px;
+        margin-top: 50px;
+        margin: 0%;
+        background-color:  rgb(37, 196, 37);
+       }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div><MArquee>STUDENT ATTENDANCE MANAGEMENT</MArquee></div>
+    </header>
+    <section id="container">
+        <div id="section">
+            <div id="s1"><img src="../Assets/MSBTE.jpg" alt="" width="100%" height="100%"></div>
+            <div id="s2">Government Residence Womwn Polytechnic, Tasgaon</div>
+        </div>
+        <div id="main">
+            <div id="div1"><img src="../Assets/school-building-5.jpg" alt="" width="100%" height="100%"></div>
+            <div id="div2">
+                <div id="login1">Login Page</div><br><br>
+                <form name="CustomerInfo" action="login.php" method="post">
+                    <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Email address</label><br>
+                        <input type="email" class="form-control" id="exampleInputEmail1" name="email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleInputPassword1" class="form-label">Password</label><br>
+                        <input type="password" class="form-control" name="password" id="exampleInputPassword1">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Check me out</label><br>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit">Submit</button>
+                    <a href="Rough.html"><input type="button" class="submit1" value="Next"></a><br><br>
+                    <span>forgot password? </span><a href="#">click here</a><br><br>
+                    <span id="span2">New Register? </span><a href="Registration.html">click here</a><br>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!--Footer Start-->
+    <footer>
+        <div></div>
+    </footer>
+    <!--Footer Start-->
+</body>
+</html>
